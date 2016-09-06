@@ -1,4 +1,4 @@
-Welcome to the TutorMentor-Program-Locator wiki!
+This is what's already available on the Internet.
 
 ![Program Locator Interactive Map](http://2.bp.blogspot.com/-EmJPVKLNvi0/Ti78aI65jLI/AAAAAAAACZo/hiF12wloQWU/s320/ProgramLocatormap.jpg) This GitHub page was created with the goal of finding volunteers/partners/investors to upgrade, then rebuild and market, the Chicago Tutor/Mentor Program Locator Directory - http://www.tutormentorprogramlocator.net/InteractiveMap.aspx_  that was first created in 2008, but has needed technical support since 2013. 
 
